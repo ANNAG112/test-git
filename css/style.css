@@ -6,3 +6,19 @@ body{
 h1{
     font-style: italic;
 }
+
+
+.card{
+    width: 250px;
+    border: 10px solid red;
+
+}
+
+.card img{
+    width: 100%;
+
+}
+
+.card h2 {
+    color: aqua;
+}
