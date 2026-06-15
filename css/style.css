@@ -6,3 +6,8 @@ body{
 h1{
     font-style: italic;
 }
+
+p{
+    text-decoration: underline;
+    background: firebrick;
+}
